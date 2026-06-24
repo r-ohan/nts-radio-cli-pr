@@ -199,3 +199,4 @@ uv run pytest
 - [everdrone/nts: NTS Radio downloader and metadata parser](https://github.com/everdrone/nts)
 - [tiktuk/raycast-nts: Show what's playing on NTS Radio in Raycast](https://github.com/tiktuk/raycast-nts)
 - [tiktuk/NTS-Now-Playing-Example: Example of using the NTS api to display now playing info](https://github.com/tiktuk/NTS-Now-Playing-Example)
+- [r-ohan/nts-radio-cli: A rich terminal player for NTS Radio with live artwork (Rust/TUI)](https://github.com/r-ohan/nts-radio-cli)
